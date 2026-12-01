@@ -12,6 +12,7 @@ to open-source Haskell contributions, age 18 years or older, in most countries.
 <img src="/images/gsoc-logo.svg" alt="Google Summer of Code"
         style="width: 100%;">
 
-# Google Summer of Code 2026
+# Google Summer of Code 2027
 
-[GSoC 2026 has concluded](https://blog.haskell.org/gsoc-2026/). We hope to participate again in 2027!
+We are currently [looking for ideas](/ideas.html) that students/contributors
+could work on during Google Summer of Code 2027.
