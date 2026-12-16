@@ -5,7 +5,7 @@ title: Contact
 # Contact
 
 The Summer of Haskell is organised by the
-[Haskell.org Committee](https://wiki.haskell.org/Haskell.org_committee).  You
+[Haskell.org Committee](https://www.haskell.org/haskell-org-committee/).  You
 can reach us by sending an email to `committee [AT] haskell.org`.
 
 There is also an IRC channel called `#haskell` on
